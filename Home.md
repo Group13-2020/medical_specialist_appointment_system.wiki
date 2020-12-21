@@ -1,1 +1,0 @@
-Welcome to the medical_specialist_appointment_system wiki!
