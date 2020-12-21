@@ -1,4 +1,4 @@
-1. Data security, example password encryption 
-2. System reliability, to be accessed 24/7
-3. Compatibility, to run on different browsers
-4. Response time, to respond faster
+1.The system should protect the data of all its users 
+2. The system should be reliable and accessed 24/7
+3. The system should be compatible to different browsers
+4. The system should respond in less than 5 seconds to all requests.
